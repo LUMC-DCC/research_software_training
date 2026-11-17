@@ -28,4 +28,4 @@ Want to hear about the next sessions? [Sign up here](https://forms.cloud.microso
 
 ## Materials
 
-The slides and materials will be posted here after the session.
+Use the embedded slides viewer above, or open the deck in a new tab from the Materials panel. The repository has the slides, the demo code (`demo/analysis_final_v3/`: two Python scripts with no README, code only, no data) and the run sheet (`demo/RUNSHEET.md`) with the demo steps and the prompts used to let an AI assistant draft documentation.

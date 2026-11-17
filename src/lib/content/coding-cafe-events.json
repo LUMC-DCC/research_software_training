@@ -21,7 +21,8 @@
 		"location": "J-01-128",
 		"speaker": "Özgün Balaban",
 		"slug": "2026-11-17-document-your-code",
-		"slides": "",
+		"slides": "https://lumc-dcc.github.io/2026-11-document-your-code/",
+		"repo": "https://github.com/LUMC-DCC/2026-11-document-your-code",
 		"tags": ["documentation", "README", "AI"]
 	}, 
 			{
