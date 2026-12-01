@@ -1,15 +1,16 @@
 [
 				{
-		"title": "Tentative",
+		"title": "Pin your dependencies",
+		"subtitle": "then Advent of Code",
 		"date": "2026-12-08",
 		"startTime": "13:00",
 		"endTime": "14:30",
-		"description": "coming soon",
-		"location": "coming soon",
-		"speaker": "coming soon",
-		"slug": "2026-12-08",
+		"description": "The last Coding Café of the year, in two halves. First a short talk on dependencies: why a script that ran last year breaks today although nobody changed it, and how to record the packages and versions your code needs so a colleague (or you, next year) can install and run it, with pip, uv, conda and, for R, renv. Then we play Advent of Code: small programming puzzles, solved together in pairs, in any language. Bring your laptop.",
+		"location": "T-00-012",
+		"speaker": "Özgün Balaban",
+		"slug": "2026-12-08-pin-your-dependencies",
 		"slides": "",
-		"tags": []
+		"tags": ["dependencies", "reproducibility", "Python", "R", "Advent of Code"]
 	}, 
 			{
 		"title": "Document your code",
